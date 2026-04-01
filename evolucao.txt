@@ -1,0 +1,11 @@
+Observações sobre a Lista
+
+- Na minha opnião a introdução a funções facilita processos e deixa o código mais limpo
+
+- A introdução a array para matrizes não foi de grande complexidade, já que a dinamica é um tanto parecido com array unidimencionais.
+
+- As questões em suas maioria trabalharam questões de mapa, caminhos e localizações, foi um bom treino para relembrar funções recursivas.
+
+- A IA foi ultilizada para : Aprender o conteudo (Notebooklm), para entender a lógica de questões (Gemini) e para criar casos a parte para ultilizar o Oraculo do Huxley (Gemini)
+
+- Quanto a dificuldades destaco a leitura de strings e separação de comandos, principalmente em como tratar o \n e o \0
